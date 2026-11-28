@@ -4,6 +4,11 @@
    price: null מציג "מחיר בוואטסאפ". badge: תגית על התמונה. finance: true מציג מימון גם לרכב ישן יותר.
    מימון מוצג אוטומטית לרכבים חדשים יותר (ראו site.js). */
 window.KAHLON_CARS = [
+  { id: "mazda3-2015", brand: "מאזדה", cats: "city family sport", title: "מאזדה 3 ספיריט", en: "Mazda 3 Spirit", year: 2015, km: 157000, hand: "3 פרטי", engine: "2000 · 165 כ״ס", test: "לשנה מלאה", trim: "Spirit האצ׳בק",
+    badge: "טסט לשנה", price: 42000,
+    extras: ["גג נפתח", "גלגלי מגנזיום", "האצ׳בק"],
+    note: "שמור ומטופל · במצב חדש",
+    photos: ["img/cars/mazda3-2015-1.jpg", "img/cars/mazda3-2015-2.jpg", "img/cars/mazda3-2015-3.jpg"] },
   { id: "verso-2011", brand: "טויוטה", cats: "family", title: "טויוטה ורסו", en: "Toyota Verso", year: 2011, km: 179000, hand: "3 פרטי", engine: "1800", gear: "אוטומט", test: "חצי שנה", trim: "GLI",
     badge: "7 מקומות", price: 28500,
     extras: ["7 מקומות", "מולטימדיה", "מצלמה", "4 צמיגים חדשים", "לאחר טיפול"],
