@@ -118,7 +118,7 @@ window.KAHLON_CARS = [
     extras: ["מולטימדיה"], note: "שמור ומטופל · במצב מצוין",
     photos: ["img/cars/yaris-2011-1.jpg", "img/cars/yaris-2011-2.jpg", "img/cars/yaris-2011-3.jpg"] },
   { id: "mazda3-2012", brand: "מאזדה", cats: "city family", title: "מאזדה 3", en: "Mazda 3", year: 2012, km: 195000, test: "לחצי שנה",
-    price: 12000,
+    price: 11500,
     extras: ["מולטימדיה"], note: "לאחר טיפול · שמורה ומטופלת",
     photos: ["img/cars/mazda3-2012-1.jpg", "img/cars/mazda3-2012-2.jpg", "img/cars/mazda3-2012-3.jpg"] }
 ];
