@@ -104,7 +104,7 @@ window.KAHLON_CARS = [
     extras: ["מצלמת רוורס", "מולטימדיה", "וו גרירה"], note: "שמורה ומטופלת",
     photos: ["img/cars/forester-2010-1.jpg", "img/cars/forester-2010-2.jpg", "img/cars/forester-2010-3.jpg"] },
   { id: "yaris-2011", brand: "טויוטה", cats: "city", title: "טויוטה יאריס", en: "Toyota Yaris", year: 2011, km: 163000, hand: "3 פרטי", engine: "1350", gear: "אוטומט", test: "לחצי שנה",
-    price: 16900,
+    price: 16000,
     extras: ["מולטימדיה"], note: "שמור ומטופל · במצב מצוין",
     photos: ["img/cars/yaris-2011-1.jpg", "img/cars/yaris-2011-2.jpg", "img/cars/yaris-2011-3.jpg"] },
   { id: "mazda3-2012", brand: "מאזדה", cats: "city family", title: "מאזדה 3", en: "Mazda 3", year: 2012, km: 195000, test: "לחצי שנה",
