@@ -4,6 +4,11 @@
    price: null מציג "מחיר בוואטסאפ". badge: תגית על התמונה. finance: true מציג מימון גם לרכב ישן יותר.
    מימון מוצג אוטומטית לרכבים חדשים יותר (ראו site.js). */
 window.KAHLON_CARS = [
+  { id: "ibiza-2014", brand: "סיאט", cats: "city sport", title: "סיאט איביזה FR", en: "Seat Ibiza FR", year: 2014, km: 189000, hand: "2 פרטי", engine: "1200 טורבו · 105 כ״ס", test: "לשנה מלאה", trim: "FR",
+    badge: "טסט לשנה", price: 28000,
+    extras: ["ג׳נטים", "גג נפתח", "מולטימדיה", "חיישני רוורס", "מובילאיי"],
+    note: "שמור ומטופל · במצב מצוין",
+    photos: ["img/cars/ibiza-2014-1.jpg", "img/cars/ibiza-2014-2.jpg", "img/cars/ibiza-2014-3.jpg"] },
   { id: "mazda3-2015", brand: "מאזדה", cats: "city family sport", title: "מאזדה 3 ספיריט", en: "Mazda 3 Spirit", year: 2015, km: 157000, hand: "3 פרטי", engine: "2000 · 165 כ״ס", test: "לשנה מלאה", trim: "Spirit האצ׳בק",
     badge: "טסט לשנה", price: 42000,
     extras: ["גג נפתח", "גלגלי מגנזיום", "האצ׳בק"],
