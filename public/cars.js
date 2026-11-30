@@ -25,7 +25,7 @@ window.KAHLON_CARS = [
     note: "שמור ומטופח",
     photos: ["img/cars/deepal2-2026-1.jpg", "img/cars/deepal2-2026-2.jpg", "img/cars/deepal2-2026-3.jpg"] },
   { id: "swift-2026", brand: "סוזוקי", cats: "city", title: "סוזוקי סוויפט", en: "Suzuki Swift Hybrid", year: 2026, km: 2100, hand: "0 (ליסינג פרטי)", engine: "היברידי", gear: "אוטומט", test: "עד 07/2027",
-    badge: "חדשה לגמרי", price: 109900,
+    badge: "2,100 ק״מ בלבד", price: 109900,
     extras: ["גלגלי מגנזיום", "פנסי לד קדימה ואחורה", "שליטה מלאה מההגה", "מסך מולטימדיה Apple CarPlay / Android Auto", "שיפטרים בהגה", "חימום מושבים", "שלל בקרות בטיחות"],
     note: "2,100 ק״מ בלבד · התחייבות מלאה בבדיקה",
     photos: ["img/cars/swift-2026-1.jpg", "img/cars/swift-2026-2.jpg", "img/cars/swift-2026-3.jpg"] },
