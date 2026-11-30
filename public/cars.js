@@ -91,7 +91,7 @@ window.KAHLON_CARS = [
     extras: ["וו גרירה", "מולטימדיה", "חישוקי מגנזיום"], note: "במצב מצוין · נוסע כחדש",
     photos: ["img/cars/crv-2011-1.jpg", "img/cars/crv-2011-2.jpg", "img/cars/crv-2011-3.jpg"] },
   { id: "forester-2010", brand: "סובארו", cats: "family 4x4", title: "סובארו פורסטר", en: "Subaru Forester", year: 2010, km: 220000, engine: "2.0", gear: "אוטומט", test: "לשנה מלאה",
-    badge: "4X4", price: 21000,
+    badge: "4X4", price: 19000,
     extras: ["מצלמת רוורס", "מולטימדיה", "וו גרירה"], note: "שמורה ומטופלת",
     photos: ["img/cars/forester-2010-1.jpg", "img/cars/forester-2010-2.jpg", "img/cars/forester-2010-3.jpg"] },
   { id: "yaris-2011", brand: "טויוטה", cats: "city", title: "טויוטה יאריס", en: "Toyota Yaris", year: 2011, km: 163000, hand: "3 פרטי", engine: "1350", gear: "אוטומט", test: "לחצי שנה",
