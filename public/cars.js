@@ -44,11 +44,6 @@ window.KAHLON_CARS = [
     extras: ["גלגלי מגנזיום", "פנסי לד", "וו גרירה ברישיון", "בורר מצבי נהיגה", "שליטה מלאה מההגה", "מסך מולטימדיה ענק תומך קארפליי", "מזגן עובד מצוין", "שעון אנלוגי"],
     note: "היסטוריית טיפולים מלאה בסוזוקי · התחייבות בבדיקה",
     photos: ["img/cars/vitara-2016-1.jpg", "img/cars/vitara-2016-2.jpg", "img/cars/vitara-2016-3.jpg"] },
-  { id: "cx5-2018", brand: "מאזדה", cats: "family", title: "מאזדה CX-5", en: "Mazda CX-5", year: 2018, km: 195000, hand: 2, engine: "2000", gear: "אוטומט", test: "10 חודשים",
-    badge: "צורה חדשה", price: 56000,
-    extras: ["צורה חדשה", "לאחר טיפול"],
-    note: "שמור ומטופל, במצב מצוין",
-    photos: ["img/cars/cx5-2018-1.jpg", "img/cars/cx5-2018-2.jpg", "img/cars/cx5-2018-3.jpg"] },
   { id: "bmw-e46", brand: "ב.מ.וו", cats: "sport", title: "ב.מ.וו E46 קופה", en: "BMW E46 Coupe M54 3.0L", year: "", km: null, engine: "3.0 M54 (ברישיון 318Ci)", gear: "ידני 5 הילוכים",
     badge: "גיר ידני", price: 60000,
     extras: ["דיפרנציאל נעול חדש", "קלאץ׳ מחוזק חדש", "טמבונים ומכסה מנוע M3", "מושבי באקט M", "ג׳אנטים 19", "סטרייט פייפ", "קוויק שיפט", "Angel Eyes LED", "גג שמש תקין", "מולטימדיה", "הנמכות"],
@@ -112,13 +107,6 @@ window.KAHLON_CARS = [
     price: 16000,
     extras: ["מולטימדיה"], note: "שמור ומטופל · במצב מצוין",
     photos: ["img/cars/yaris-2011-1.jpg", "img/cars/yaris-2011-2.jpg", "img/cars/yaris-2011-3.jpg"] },
-  { id: "mazda3-2012", brand: "מאזדה", cats: "city family", title: "מאזדה 3", en: "Mazda 3", year: 2012, km: 195000, test: "לחצי שנה",
-    price: 11500,
-    extras: ["מולטימדיה"], note: "לאחר טיפול · שמורה ומטופלת",
-    photos: ["img/cars/mazda3-2012-1.jpg", "img/cars/mazda3-2012-2.jpg", "img/cars/mazda3-2012-3.jpg"] }
-];
-
-window.KAHLON_CATS = [
   { id: "family", name: "משפחתי / SUV", icon: "suv" },
   { id: "city", name: "עירוני", icon: "city" },
   { id: "4x4", name: "4X4", icon: "4x4" },
