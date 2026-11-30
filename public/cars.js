@@ -107,6 +107,9 @@ window.KAHLON_CARS = [
     price: 16000,
     extras: ["מולטימדיה"], note: "שמור ומטופל · במצב מצוין",
     photos: ["img/cars/yaris-2011-1.jpg", "img/cars/yaris-2011-2.jpg", "img/cars/yaris-2011-3.jpg"] },
+];
+
+window.KAHLON_CATS = [
   { id: "family", name: "משפחתי / SUV", icon: "suv" },
   { id: "city", name: "עירוני", icon: "city" },
   { id: "4x4", name: "4X4", icon: "4x4" },
