@@ -79,7 +79,7 @@ window.KAHLON_CARS = [
     note: "שמורה ומטופלת, מוכנה לנסיעה · התחייבות בבדיקה על מנוע, גיר ושלדה",
     photos: ["img/cars/sportage-2019-1.jpg", "img/cars/sportage-2019-2.jpg", "img/cars/sportage-2019-3.jpg"] },
   { id: "veloster-2016", brand: "יונדאי", cats: "sport city", title: "יונדאי ולוסטר", en: "Hyundai Veloster", year: 2016, km: 128000, hand: "2 פרטית", gear: "אוטומט", test: "לשנה", trim: "ELITE",
-    badge: "דגם אחרון שהגיע לארץ", price: 44000,
+    badge: "דגם אחרון שהגיע לארץ", price: 42000,
     extras: ["גג נפתח", "ריפודי עור אדומים", "הנעה בכפתור", "מולטימדיה ושמע משודרגים", "מצלמת רוורס"],
     note: "עבר במשפחה · ללא תאונות · שמורה ומטופלת בקפידה",
     photos: ["img/cars/veloster-2016-1.jpg", "img/cars/veloster-2016-2.jpg", "img/cars/veloster-2016-3.jpg"] },
