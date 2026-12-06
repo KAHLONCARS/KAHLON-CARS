@@ -15,7 +15,7 @@ window.KAHLON_CARS = [
     note: "שמור ומטופל · במצב מצוין",
     photos: ["img/cars/ibiza-2014-1.jpg", "img/cars/ibiza-2014-2.jpg", "img/cars/ibiza-2014-3.jpg"] },
   { id: "mazda3-2015", brand: "מאזדה", cats: "city family sport", title: "מאזדה 3 ספיריט", en: "Mazda 3 Spirit", year: 2015, km: 157000, hand: "3 פרטי", engine: "2000 · 165 כ״ס", test: "לשנה מלאה", trim: "Spirit האצ׳בק",
-    badge: "טסט לשנה", price: 42000,
+    badge: "טסט לשנה", price: 39000,
     extras: ["גג נפתח", "גלגלי מגנזיום", "האצ׳בק"],
     note: "שמור ומטופל · במצב חדש",
     photos: ["img/cars/mazda3-2015-1.jpg", "img/cars/mazda3-2015-2.jpg", "img/cars/mazda3-2015-3.jpg"] },
