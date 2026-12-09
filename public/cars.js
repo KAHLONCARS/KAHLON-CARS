@@ -95,10 +95,6 @@ window.KAHLON_CARS = [
     badge: "4X4", price: 19000,
     extras: ["מצלמת רוורס", "מולטימדיה", "וו גרירה"], note: "שמורה ומטופלת",
     photos: ["img/cars/forester-2010-1.jpg", "img/cars/forester-2010-2.jpg", "img/cars/forester-2010-3.jpg"] },
-  { id: "yaris-2011", brand: "טויוטה", cats: "city", title: "טויוטה יאריס", en: "Toyota Yaris", year: 2011, km: 163000, hand: "3 פרטי", engine: "1350", gear: "אוטומט", test: "לחצי שנה",
-    price: 16000,
-    extras: ["מולטימדיה"], note: "שמור ומטופל · במצב מצוין",
-    photos: ["img/cars/yaris-2011-1.jpg", "img/cars/yaris-2011-2.jpg", "img/cars/yaris-2011-3.jpg"] },
 ];
 
 window.KAHLON_CATS = [
