@@ -253,7 +253,7 @@
             (canFin(c) && c.price ? '<a class="btn btn-fin btn-sm" data-car="' + esc(c.title) + '" data-year="' + c.year + '" data-price="' + c.price + '" href="finance.html?car=' + encodeURIComponent(c.title) + '&year=' + c.year + '&price=' + c.price + '#calc">בדיקת מימון מלאה</a>' : '') +
             '<a class="btn btn-sm btn-soft" href="tradein.html?want=' + encodeURIComponent(c.id) + '">יש לי רכב לטרייד־אין</a>' +
           '</div>' +
-          (canFin(c) && c.price ? '<p class="note">* להמחשה בלבד. התנאים בפועל נקבעים מול חברת המימון ובכפוף לאישור.</p>' : '') +
+          (canFin(c) && c.price ? '<p class="note">* חישוב לפי ריבית משוערת של 7%, להמחשה בלבד. הריבית בפועל משתנה בין חברות המימון ולפי נתוני הלקוח. התנאים נקבעים מול חברת המימון ובכפוף לאישור. <a href="' + wa('היי, אשמח להצעת מימון אישית ל' + c.title + ' ' + c.year) + '" target="_blank" rel="noopener">לקבלת הצעה אישית בוואטסאפ</a></p>' : '') +
         '</div></aside>';
       wireGal(cp);
       var g = cp.querySelector('.gal'), th = cp.querySelectorAll('.thumbs button');
