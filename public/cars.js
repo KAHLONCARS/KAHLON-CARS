@@ -15,7 +15,7 @@ window.KAHLON_CARS = [
     note: "113,000 ק״מ בלבד",
     photos: ["img/cars/ibiza-2012-1.jpg", "img/cars/ibiza-2012-2.jpg", "img/cars/ibiza-2012-3.jpg"] },
   { id: "ibiza-2014", brand: "סיאט", cats: "city sport", title: "סיאט איביזה FR", en: "Seat Ibiza FR", year: 2014, km: 189000, hand: "2 פרטי", engine: "1200 טורבו · 105 כ״ס", test: "לשנה מלאה", trim: "FR",
-    badge: "טסט לשנה", price: 28000,
+    badge: "טסט לשנה", price: 22500,
     extras: ["ג׳נטים", "גג נפתח", "מולטימדיה", "חיישני רוורס", "מובילאיי"],
     note: "שמור ומטופל · במצב מצוין",
     photos: ["img/cars/ibiza-2014-1.jpg", "img/cars/ibiza-2014-2.jpg", "img/cars/ibiza-2014-3.jpg"] },
