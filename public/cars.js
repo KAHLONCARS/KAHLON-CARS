@@ -25,7 +25,7 @@ window.KAHLON_CARS = [
     note: "שמור ומטופל · במצב חדש",
     photos: ["img/cars/mazda3-2015-1.jpg", "img/cars/mazda3-2015-2.jpg", "img/cars/mazda3-2015-3.jpg"] },
   { id: "verso-2011", brand: "טויוטה", cats: "family", title: "טויוטה ורסו", en: "Toyota Verso", year: 2011, km: 179000, hand: "3 פרטי", engine: "1800", gear: "אוטומט", test: "חצי שנה", trim: "GLI",
-    badge: "7 מקומות", price: 27500,
+    badge: "7 מקומות", price: 26000,
     extras: ["7 מקומות", "מולטימדיה", "מצלמה", "4 צמיגים חדשים", "לאחר טיפול"],
     note: "שמור ומטופל · במצב מצוין",
     photos: ["img/cars/verso-2011-1.jpg", "img/cars/verso-2011-2.jpg", "img/cars/verso-2011-3.jpg"] },
@@ -97,7 +97,7 @@ window.KAHLON_CARS = [
     extras: ["מצלמת רוורס", "חישוקי מגנזיום"], note: "מצב מצוין",
     photos: ["img/cars/megane-2015-1.jpg", "img/cars/megane-2015-2.jpg", "img/cars/megane-2015-3.jpg"] },
   { id: "forester-2010", brand: "סובארו", cats: "family 4x4", title: "סובארו פורסטר", en: "Subaru Forester", year: 2010, km: 220000, engine: "2.0", gear: "אוטומט", test: "לשנה מלאה",
-    badge: "4X4", price: 19000,
+    badge: "4X4", price: 15500,
     extras: ["מצלמת רוורס", "מולטימדיה", "וו גרירה"], note: "שמורה ומטופלת",
     photos: ["img/cars/forester-2010-1.jpg", "img/cars/forester-2010-2.jpg", "img/cars/forester-2010-3.jpg"] },
 ];
