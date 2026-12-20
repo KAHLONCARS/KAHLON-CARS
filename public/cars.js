@@ -10,7 +10,7 @@ window.KAHLON_CARS = [
     note: "פלאג אין הייבריד 4X4 · התחייבות מלאה בבדיקה",
     photos: ["img/cars/xc90-2021-1.jpg", "img/cars/xc90-2021-2.jpg", "img/cars/xc90-2021-3.jpg", "img/cars/xc90-2021-4.jpg", "img/cars/xc90-2021-5.jpg"] },
   { id: "ibiza-2012", brand: "סיאט", cats: "city budget", title: "סיאט איביזה", en: "Seat Ibiza", year: 2012, km: 113000, hand: "0 פרטי", engine: "1400", gear: "ידני", trim: "",
-    badge: "113,000 ק״מ", price: 19000,
+    badge: "113,000 ק״מ", price: 18000,
     extras: ["טיפול גדול כולל טיימינג", "4 צמיגים חדשים", "מסך מולטימדיה"],
     note: "113,000 ק״מ בלבד",
     photos: ["img/cars/ibiza-2012-1.jpg", "img/cars/ibiza-2012-2.jpg", "img/cars/ibiza-2012-3.jpg"] },
