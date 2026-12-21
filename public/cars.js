@@ -4,6 +4,10 @@
    price: null מציג "מחיר בוואטסאפ". badge: תגית על התמונה. finance: true מציג מימון גם לרכב ישן יותר.
    מימון מוצג אוטומטית לרכבים חדשים יותר (ראו site.js). */
 window.KAHLON_CARS = [
+  { id: "sportage-2015", brand: "קיה", cats: "family", title: "קיה ספורטאז׳", en: "Kia Sportage", year: 2015, km: 138000, hand: "02", test: "חצי שנה",
+    badge: "שמור ומטופל", price: 34500,
+    extras: ["וו גרירה ברשיון", "מולטימדיה", "מגנזיום", "מצלמת רוורס"], note: "שמור ומטופל · במצב מצוין",
+    photos: ["img/cars/sportage-2015-1.jpg", "img/cars/sportage-2015-2.jpg", "img/cars/sportage-2015-3.jpg", "img/cars/sportage-2015-4.jpg", "img/cars/sportage-2015-5.jpg"] },
   { id: "xc90-2021", brand: "וולוו", cats: "family 4x4 sport", title: "וולוו XC90 T8", en: "Volvo XC90 T8", year: 2021, km: 130000, hand: "00 פרטית", engine: "2000 טורבו פלאג אין הייבריד", trim: "R-DESIGN",
     badge: "R-DESIGN · 7 מקומות", price: 199900,
     extras: ["פנסי לד", "גלגלי מגנזיום", "7 מקומות ישיבה", "גג פנורמי ענק", "מראות מתקפלות", "מתלי אוויר מתכווננים", "שליטה מלאה מההגה", "לוח שעונים דיגיטלי", "מושבי עור חשמליים", "חימום/קירור בכיסאות", "מערכת רמקולים HARMAN KARDON", "בורר מצבי נהיגה", "שלל בקרות בטיחות"],
