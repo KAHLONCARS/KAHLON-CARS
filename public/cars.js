@@ -53,7 +53,7 @@ window.KAHLON_CARS = [
     extras: ["דגם Tech הכי מפואר", "ללא תאונות, עבר ביטוחי נקי", "התחייבות בבדיקה", "100% מימון ללא מקדמה"],
     note: "שמור ומטופל בזמן · לאחר טסט וטיפול",
     photos: ["img/cars/xmax-2023-1.jpg", "img/cars/xmax-2023-2.jpg", "img/cars/xmax-2023-3.jpg"] },
-  { id: "vitara-2020", brand: "סוזוקי", cats: "family", title: "סוזוקי ויטרה", en: "Suzuki Vitara GLXV", year: 2020, km: 132000, hand: 1, engine: "1.0 טורבו", gear: "אוטומט", test: "עד סוף השנה", trim: "GLXV",
+  { id: "vitara-2020", brand: "סוזוקי", cats: "family", title: "סוזוקי ויטרה", en: "Suzuki Vitara GLXV", year: 2020, km: 132000, hand: 1, engine: "1.0 טורבו", gear: "אוטומט", test: "לשנה מלאה", trim: "GLXV",
     badge: "רמת גימור GLXV", price: null,
     extras: ["מערכת מולטימדיה", "מושבי עור בשילוב אלקנטרה", "מערכות בטיחות + מובילאיי", "אבזור עשיר"],
     note: "צבע כסף מטאלי · שמורה ומטופלת, מוכנה לנסיעה",
