@@ -85,10 +85,6 @@ window.KAHLON_CARS = [
     price: 11900,
     extras: ["מצלמת רוורס", "חישוקי מגנזיום"], note: "מצב מצוין",
     photos: ["img/cars/megane-2015-1.jpg", "img/cars/megane-2015-2.jpg", "img/cars/megane-2015-3.jpg"] },
-  { id: "forester-2010", brand: "סובארו", cats: "family 4x4", title: "סובארו פורסטר", en: "Subaru Forester", year: 2010, km: 220000, engine: "2.0", gear: "אוטומט", test: "לשנה מלאה",
-    badge: "4X4", price: 15500,
-    extras: ["מצלמת רוורס", "מולטימדיה", "וו גרירה"], note: "שמורה ומטופלת",
-    photos: ["img/cars/forester-2010-1.jpg", "img/cars/forester-2010-2.jpg", "img/cars/forester-2010-3.jpg"] },
 ];
 
 window.KAHLON_CATS = [
