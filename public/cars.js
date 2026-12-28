@@ -4,7 +4,7 @@
    price: null מציג "מחיר בוואטסאפ". badge: תגית על התמונה. finance: true מציג מימון גם לרכב ישן יותר.
    מימון מוצג אוטומטית לרכבים חדשים יותר (ראו site.js). */
 window.KAHLON_CARS = [
-  { id: "ibiza-2017", brand: "סיאט", cats: "city", title: "סיאט איביזה", en: "Seat Ibiza Style", year: 2017, km: 151000, hand: 3, test: "עד 05/2027", engine: "1.0 TSI · 110 כ״ס", gear: "אוטומט", trim: "Style",
+  { id: "ibiza-2017", brand: "סיאט", cats: "city", title: "סיאט איביזה", en: "Seat Ibiza Style", year: 2017, km: 151000, hand: "02", test: "עד 05/2027", engine: "1.0 TSI · 110 כ״ס", gear: "אוטומט", trim: "Style",
     badge: "1.0 TSI · אוטומט", price: 33500,
     extras: ["ספר טיפולים מלא", "התחייבות מלאה בבדיקה"], note: "שמורה ומטופלת · ספר טיפולים מלא",
     photos: ["img/cars/ibiza-2017-1.jpg", "img/cars/ibiza-2017-2.jpg", "img/cars/ibiza-2017-3.jpg", "img/cars/ibiza-2017-4.jpg", "img/cars/ibiza-2017-5.jpg"] },
