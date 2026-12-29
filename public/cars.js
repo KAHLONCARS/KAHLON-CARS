@@ -84,7 +84,7 @@ window.KAHLON_CARS = [
     extras: ["גג נפתח", "ריפודי עור אדומים", "הנעה בכפתור", "מולטימדיה ושמע משודרגים", "מצלמת רוורס"],
     note: "עבר במשפחה · ללא תאונות · שמורה ומטופלת בקפידה",
     photos: ["img/cars/veloster-2016-1.jpg", "img/cars/veloster-2016-2.jpg", "img/cars/veloster-2016-3.jpg"] },
-  { id: "proace-2021", brand: "טויוטה", cats: "work", title: "טויוטה פרואייס", en: "Toyota ProAce", year: 2021, km: 158000, hand: 1, engine: "דיזל", gear: "אוטומט",
+  { id: "proace-2021", brand: "טויוטה", cats: "work", title: "טויוטה פרואייס", en: "Toyota ProAce", year: 2021, km: 158000, hand: "01", engine: "דיזל", gear: "אוטומט",
     badge: "מחירון 86,000 ₪", price: 58000,
     extras: ["וו גרירה ברישיון", "מרווח ונוח לעבודה"], note: "מטופל, שמור ותקין · התחייבות בבדיקה",
     photos: ["img/cars/proace-2021-1.jpg", "img/cars/proace-2021-2.jpg", "img/cars/proace-2021-3.jpg"] },
