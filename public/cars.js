@@ -4,6 +4,10 @@
    price: null מציג "מחיר בוואטסאפ". badge: תגית על התמונה. finance: true מציג מימון גם לרכב ישן יותר.
    מימון מוצג אוטומטית לרכבים חדשים יותר (ראו site.js). */
 window.KAHLON_CARS = [
+  { id: "i30-2016", brand: "יונדאי", cats: "family", title: "יונדאי i30 סטיישן", en: "Hyundai i30 SW", year: 2016, km: 190000, hand: "01", test: "חצי שנה", engine: "1600", gear: "אוטומט",
+    badge: "בהזדמנות 🔥", price: 17900,
+    extras: ["מערכת מובילאיי", "מולטימדיה", "מצלמה", "חיישנים", "מגנזיום", "2 מפתחות מקוריים"], note: "במצב מצוין · 2 מפתחות מקוריים",
+    photos: ["img/cars/i30-2016-1.jpg", "img/cars/i30-2016-2.jpg", "img/cars/i30-2016-3.jpg", "img/cars/i30-2016-4.jpg", "img/cars/i30-2016-5.jpg"] },
   { id: "auris-2008", brand: "טויוטה", cats: "city budget", title: "טויוטה אוריס", en: "Toyota Auris", year: 2008, km: 200000, hand: "03 פרטי", test: "10 חודשים", engine: "1600",
     badge: "שמור ומטופל", price: 12900,
     extras: ["מגנזיום", "מולטימדיה", "מצלמת רוורס"], note: "שמור ומטופל · במצב מצוין",
