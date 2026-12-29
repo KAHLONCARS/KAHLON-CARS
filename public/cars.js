@@ -4,6 +4,10 @@
    price: null מציג "מחיר בוואטסאפ". badge: תגית על התמונה. finance: true מציג מימון גם לרכב ישן יותר.
    מימון מוצג אוטומטית לרכבים חדשים יותר (ראו site.js). */
 window.KAHLON_CARS = [
+  { id: "auris-2008", brand: "טויוטה", cats: "city budget", title: "טויוטה אוריס", en: "Toyota Auris", year: 2008, km: 200000, hand: "03 פרטי", test: "10 חודשים", engine: "1600",
+    badge: "שמור ומטופל", price: 12900,
+    extras: ["מגנזיום", "מולטימדיה", "מצלמת רוורס"], note: "שמור ומטופל · במצב מצוין",
+    photos: ["img/cars/auris-2008-1.jpg", "img/cars/auris-2008-2.jpg", "img/cars/auris-2008-3.jpg", "img/cars/auris-2008-4.jpg", "img/cars/auris-2008-5.jpg"] },
   { id: "ibiza-2017", brand: "סיאט", cats: "city", title: "סיאט איביזה", en: "Seat Ibiza Style", year: 2017, km: 151000, hand: "02", test: "עד 05/2027", engine: "1.0 TSI · 110 כ״ס", gear: "אוטומט", trim: "Style",
     badge: "1.0 TSI · אוטומט", price: 33500,
     extras: ["ספר טיפולים מלא", "התחייבות מלאה בבדיקה"], note: "שמורה ומטופלת · ספר טיפולים מלא",
