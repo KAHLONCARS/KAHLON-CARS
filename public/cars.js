@@ -4,6 +4,10 @@
    price: null מציג "מחיר בוואטסאפ". badge: תגית על התמונה. finance: true מציג מימון גם לרכב ישן יותר.
    מימון מוצג אוטומטית לרכבים חדשים יותר (ראו site.js). */
 window.KAHLON_CARS = [
+  { id: "deepal-s07-2025", brand: "צ׳אנגן", cats: "family", title: "צ׳אנגן דיפאל S07", en: "Changan Deepal S07 Premium Tech", year: 2025, km: 21000, hand: "00 (ליסינג פרטי)", engine: "חשמלי · 218 כ״ס", gear: "אוטומט", trim: "PREMIUM TECH",
+    badge: "חשמלי · 21,000 ק״מ", price: 124900,
+    extras: ["גג פנורמי ענק", "מושבים חשמליים מחוממים ומאווררים", "הגה מחומם", "מסך 15.6 אינץ׳", "מערכת שמע 14 רמקולים", "מצלמות 360", "תצוגה עילית HUD", "CarPlay ו-Android Auto אלחוטיים", "תא מטען חשמלי", "חלונות ללא מסגרת", "בקרת שיוט אדפטיבית", "מערכות בטיחות מתקדמות"], note: "שחור מטאלי בגוון כחול · טווח עד 475 ק״מ (WLTP)",
+    photos: ["img/cars/deepal-s07-2025-1.jpg", "img/cars/deepal-s07-2025-2.jpg", "img/cars/deepal-s07-2025-3.jpg", "img/cars/deepal-s07-2025-4.jpg", "img/cars/deepal-s07-2025-5.jpg", "img/cars/deepal-s07-2025-6.jpg"] },
   { id: "i30-2016", brand: "יונדאי", cats: "family", title: "יונדאי i30 סטיישן", en: "Hyundai i30 SW", year: 2016, km: 190000, hand: "01", test: "חצי שנה", engine: "1600", gear: "אוטומט",
     badge: "בהזדמנות 🔥", price: 17900,
     extras: ["מערכת מובילאיי", "מולטימדיה", "מצלמה", "חיישנים", "מגנזיום", "2 מפתחות מקוריים"], note: "במצב מצוין · 2 מפתחות מקוריים",
