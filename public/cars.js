@@ -17,7 +17,7 @@ window.KAHLON_CARS = [
     extras: ["מגנזיום", "מולטימדיה", "מצלמת רוורס"], note: "שמור ומטופל · במצב מצוין",
     photos: ["img/cars/auris-2008-1.jpg", "img/cars/auris-2008-2.jpg", "img/cars/auris-2008-3.jpg", "img/cars/auris-2008-4.jpg", "img/cars/auris-2008-5.jpg"] },
   { id: "ibiza-2017", brand: "סיאט", cats: "city", title: "סיאט איביזה", en: "Seat Ibiza Style", year: 2017, km: 151000, hand: "02", test: "עד 05/2027", engine: "1.0 TSI · 110 כ״ס", gear: "אוטומט", trim: "Style",
-    badge: "1.0 TSI · אוטומט", price: 33500,
+    badge: "1.0 TSI · אוטומט", price: 33000,
     extras: ["ספר טיפולים מלא", "התחייבות מלאה בבדיקה"], note: "שמורה ומטופלת · ספר טיפולים מלא",
     photos: ["img/cars/ibiza-2017-1.jpg", "img/cars/ibiza-2017-2.jpg", "img/cars/ibiza-2017-3.jpg", "img/cars/ibiza-2017-4.jpg", "img/cars/ibiza-2017-5.jpg"] },
   { id: "sportage-2015", brand: "קיה", cats: "family", title: "קיה ספורטאז׳", en: "Kia Sportage", year: 2015, km: 138000, hand: "02", test: "חצי שנה",
