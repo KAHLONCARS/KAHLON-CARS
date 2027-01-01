@@ -4,6 +4,10 @@
    price: null מציג "מחיר בוואטסאפ". badge: תגית על התמונה. finance: true מציג מימון גם לרכב ישן יותר.
    מימון מוצג אוטומטית לרכבים חדשים יותר (ראו site.js). */
 window.KAHLON_CARS = [
+  { id: "picanto-2016", brand: "קיה", cats: "city budget", title: "קיה פיקנטו", en: "Kia Picanto", year: 2016, km: 60000, hand: "02", test: "לשנה שלמה",
+    badge: "שמורה במיוחד",
+    extras: ["מצב מכני וקוסמטי מצוין", "רכב מטופח, נקי ושמור מאוד"], note: "רכב שמור במיוחד, נראה ומרגיש כמו חדש",
+    photos: ["img/cars/picanto-2016-1.jpg", "img/cars/picanto-2016-2.jpg", "img/cars/picanto-2016-3.jpg", "img/cars/picanto-2016-4.jpg", "img/cars/picanto-2016-5.jpg", "img/cars/picanto-2016-6.jpg"] },
   { id: "deepal-s07-2025", brand: "צ׳אנגן", cats: "family", title: "צ׳אנגן דיפאל S07", en: "Changan Deepal S07 Premium Tech", year: 2025, km: 21000, hand: "00 (ליסינג פרטי)", engine: "חשמלי · 218 כ״ס", gear: "אוטומט", trim: "PREMIUM TECH",
     badge: "חשמלי · 21,000 ק״מ", price: 124900,
     extras: ["גג פנורמי ענק", "מושבים חשמליים מחוממים ומאווררים", "הגה מחומם", "מסך 15.6 אינץ׳", "מערכת שמע 14 רמקולים", "מצלמות 360", "תצוגה עילית HUD", "CarPlay ו-Android Auto אלחוטיים", "תא מטען חשמלי", "חלונות ללא מסגרת", "בקרת שיוט אדפטיבית", "מערכות בטיחות מתקדמות"], note: "שחור מטאלי בגוון כחול · טווח עד 475 ק״מ (WLTP)",
